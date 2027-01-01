@@ -1,0 +1,53 @@
+{
+  "duplicate_prevented": true,
+  "report": {
+    "counts": {
+      "dead": 0,
+      "pending": 0,
+      "running": 0,
+      "succeeded": 4
+    },
+    "event_counts": {
+      "claimed": 4,
+      "enqueued": 4,
+      "succeeded": 4
+    },
+    "total": 4
+  },
+  "results": [
+    {
+      "attempts": 1,
+      "kind": "sha256",
+      "result": {
+        "sha256": "f76e3b5df9c51128c4e3380d786b323e94c4711d23c3055a1f222caa66664682"
+      },
+      "state": "succeeded"
+    },
+    {
+      "attempts": 1,
+      "kind": "sum",
+      "result": {
+        "count": 3,
+        "total": 30.0
+      },
+      "state": "succeeded"
+    },
+    {
+      "attempts": 1,
+      "kind": "uppercase",
+      "result": {
+        "text": "READY FOR PICKUP"
+      },
+      "state": "succeeded"
+    },
+    {
+      "attempts": 1,
+      "kind": "wordcount",
+      "result": {
+        "characters": 31,
+        "words": 4
+      },
+      "state": "succeeded"
+    }
+  ]
+}
